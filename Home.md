@@ -8,4 +8,5 @@
 Create a functionality so that new data stations are saved by QGroundControl, and can be interfaced by Wadi Drone on future missions.
 ### Upload Mission to Data Mule System
 The default information uploaded by QGroundControl is insufficient, so we will extend its functionality so that all on board components have the required information to complete the mission.
-### 
+### Deploy a Data Station
+Add the ability to automatically query the relevant information from a data station when deployed.
