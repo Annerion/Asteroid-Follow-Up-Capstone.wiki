@@ -28,6 +28,8 @@ So that **all components have access to the required information to autonomously
 
 5. The operator should be able to start the drone’s companion computer navigation and receive confirmation that the new mission was received
 
+6. The operator should have the ability to stop the drone’s companion computers navigation code
+
 ## Definition of Done
 
 1. Pass all acceptance criteria
