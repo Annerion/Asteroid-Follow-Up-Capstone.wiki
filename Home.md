@@ -7,4 +7,4 @@
 ### Enhanced Waypoint Selection
 Currently QGroundControl allows a user to select a set of locations on a map, and passes these onto the autopilot. We will add the ability for the user to distinguish normal waypoints and camera traps
 ### Camera Trap Initialization
-We will add the ability for QGroundControl to connect to new camera traps and allow the user to identify and place them using just the 
+We will add the ability for QGroundControl to connect to new camera traps and allow the user to identify and place them using just the QGroundControl GUI.
