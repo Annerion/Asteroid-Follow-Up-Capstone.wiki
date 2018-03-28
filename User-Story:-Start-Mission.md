@@ -1,9 +1,9 @@
 # User Story: Start Mission
-As a **drone operator**
+As a **drone operator**,
 
-I want the ability to **upload a mission to the Wadi Drone data mule system**
+I want the ability to **upload a mission to the Wadi Drone data mule system**,
 
-So that **all components have access to the required information to autonomously conduct a mission**
+So that **all components have access to the required information to autonomously conduct a mission**.
 
  
 ## Acceptance Criteria
