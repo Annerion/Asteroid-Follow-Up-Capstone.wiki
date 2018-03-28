@@ -2,7 +2,7 @@
 
 As a **drone operator**,
 
-I want the ability to **automatically queried a specific data station for relevant information when deployed**,
+I want the ability to **automatically query a specific data station for relevant information when deployed**,
 
 So that **the information may be stored and used to configure future mission**.
 
