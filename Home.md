@@ -5,7 +5,7 @@
   Wadi Drone consists of a number of elements. Of relevance to our project are the drone itself, specifically the on-board software (data mule system), the data stations, and the ground control software(gcs) used to control missions called QGroundControl. For this project we would be modifying the software on the on-board computer, the data stations and QGroundControl to achieve a few new functionalities.
 ## Functionality to be Added
 ### Configure Brand new Data Stations
-Create a functionality so that new data stations are saved by QGroundControl, and can be interfaced by Wadi Drone on future missions.
+Automatically save new data station to QGroundControl and allow them to be interfaced by Wadi Drone on future missions.
 ### Upload Mission to Data Mule System
 The default information uploaded by QGroundControl is insufficient, so we will extend its functionality so that all on board components have the required information to complete the mission.
 ### Deploy a Data Station
